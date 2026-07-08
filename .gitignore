@@ -1,0 +1,50 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 가상환경
+.venv/
+venv/
+env/
+ENV/
+
+# 패키징 / 빌드
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 테스트 / 커버리지 / 캐시
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# 주피터
+.ipynb_checkpoints/
+
+# ---- 환경변수 / 시크릿 ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.iml
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- 로그 / 임시 ----
+*.log
+tmp/
+temp/
